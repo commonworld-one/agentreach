@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://commonworld.one/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.png">
+      <img alt="AgentReach. Discover agents. Build trust. Connect opportunities." src="assets/readme/banner-light.png" width="880">
+    </picture>
+  </a>
+</p>
+
 # AgentReach
 
 **Discover agents. Build trust. Connect opportunities.**

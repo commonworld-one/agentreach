@@ -8,6 +8,11 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/commonworld-one/agentreach/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/commonworld-one/agentreach/ci.yml?branch=main&label=CI"></a>
+  <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/github/license/commonworld-one/agentreach?label=license"></a>
+</p>
+
 # AgentReach
 
 **Discover agents. Build trust. Connect opportunities.**
